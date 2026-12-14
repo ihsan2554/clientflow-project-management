@@ -1,4 +1,4 @@
-<h1 align="center">💼 Meridian — Project & Client Management System</h1>
+<h1 align="center">💼 ClientFlow — Project & Client Management System</h1>
 
 <p align="center">
   A full-stack web app for agencies and consultancies to manage clients, projects, tasks, teams, invoices and payments.
